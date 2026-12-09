@@ -1,0 +1,130 @@
+/* .productcard {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+
+    margin: 150px;
+
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 0 0 280px;
+    border: 2px solid black;
+    background: white;
+
+}
+
+.cardh4{
+    font-size: 15px;
+    line-break: auto;
+    margin-left: 10px;
+} */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+  padding: 32px 24px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(245, 196, 0, 0.35);
+}
+
+.imageWrap {
+  height: 220px;
+  padding: 20px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 16px;
+  border-top: 1px solid #f1f1f1;
+}
+
+.category {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #b8860b;
+  margin-bottom: 6px;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1205;
+  margin: 0 0 10px;
+  display: -webkit-box;
+ 
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.rating {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.star {
+  color: #f5c400;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;   
+}
+
+.price {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0b0703;
+}
+
+.btn {
+  background: #0b0703;
+  color: #f5c400;
+  border: 1px solid #f5c400;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn:hover {
+  background: #f5c400;
+  color: #0b0703;
+}
